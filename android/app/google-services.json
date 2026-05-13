@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "1051275663218",
+    "project_id": "weatheraiapp-d38ed",
+    "storage_bucket": "weatheraiapp-d38ed.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1051275663218:android:56b73945359fadbf89afeb",
+        "android_client_info": {
+          "package_name": "com.example.weather_ai_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1051275663218-o26dceqnkfvo17955g5pivs9st4b3t4c.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA_pRrQTiWllfwjjlAcJXA_TkI6BOEM6Jw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1051275663218-o26dceqnkfvo17955g5pivs9st4b3t4c.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

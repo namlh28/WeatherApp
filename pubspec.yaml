@@ -1,0 +1,38 @@
+name: weather_ai_app
+description: "A new Flutter project."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.5
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+
+  # Firebase - Để đăng nhập và lưu dữ liệu
+  firebase_core: ^3.6.0
+  firebase_auth: ^5.3.1
+  cloud_firestore: ^5.4.3
+
+  # Weather API - Để lấy dữ liệu thời tiết và vị trí
+  http: ^1.2.2
+  geolocator: ^13.0.1
+  geocoding: ^3.0.0
+
+  # UI & Công cụ - Để làm giao diện đẹp và bảo mật
+  flutter_dotenv: ^5.2.1
+  intl: ^0.19.0
+  lottie: ^3.1.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - .env
